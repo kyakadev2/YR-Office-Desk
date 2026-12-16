@@ -1,0 +1,190 @@
+/* Search and date filters */
+
+.filter-container {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.filter-container input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.filter-container input[type="text"] {
+    flex: 1;
+    min-width: 180px;
+}
+
+.filter-container input[type="date"] {
+    min-width: 150px;
+}
+
+/* Search Results Section */
+
+#volunteer-search-results,
+#learner-search-results {
+    margin-bottom: 20px;
+    border-left: 4px solid #168653;
+}
+
+#volunteer-search-results h3,
+#learner-search-results h3 {
+    color: #168653;
+    margin-bottom: 15px;
+}
+
+/* =====================================
+   PAGE SECTIONS
+===================================== */
+
+.page-section {
+    width: 100%;
+}
+
+.page-section h2 {
+    color: #145A3A;
+    margin-bottom: 20px;
+}
+
+.page-section h3 {
+    color: #168653;
+    margin: 20px 0 12px;
+}
+
+
+/* =====================================
+   FORMS
+===================================== */
+
+.page-section form {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 7px;
+    color: #333333;
+}
+
+.form-group input,
+.form-group select {
+    padding: 11px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #168653;
+}
+
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.page-section button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #168653;
+    color: white;
+    cursor: pointer;
+    margin: 4px;
+}
+
+.page-section button:hover {
+    background: #145A3A;
+}
+
+#service-cancel-button {
+    background: #777777;
+}
+
+
+/* =====================================
+   CALCULATIONS
+===================================== */
+
+#service-calculation {
+    background: #F1F8F4;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+#service-calculation p {
+    margin: 8px 0;
+}
+
+
+/* =====================================
+   FILTERS
+===================================== */
+
+.filter-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-section input,
+.filter-section select {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+
+/* =====================================
+   TABLES
+===================================== */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+}
+
+.table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.table-container th,
+.table-container td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.table-container th {
+    background: #145A3A;
+    color: white;
+}
+
+.table-container tfoot {
+    font-weight: bold;
+    background: #F1F8F4;
+}

@@ -1,0 +1,80 @@
+/* =====================================
+   FINANCIAL REPORTS
+===================================== */
+
+#page-content .content-card {
+    margin-bottom: 25px;
+}
+
+#page-content .content-card h3 {
+    color: #145A3A;
+    margin-bottom: 18px;
+}
+
+#page-content .form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#page-content .form-group {
+    flex: 1;
+    min-width: 180px;
+}
+
+#page-content .form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+#page-content .form-group input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+#generate-report {
+    background: #168653;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#generate-report:hover {
+    background: #145A3A;
+}
+
+#page-content .table-container {
+    overflow-x: auto;
+}
+
+#page-content table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+#page-content table th {
+    background: #145A3A;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+#page-content table td {
+    padding: 11px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+#page-content table tr:hover {
+    background: #f5f7f6;
+}
+
+#financial-summary-body tr:nth-last-child(-n+3) {
+    background: #edf5ef;
+}

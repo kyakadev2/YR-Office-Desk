@@ -1,0 +1,45 @@
+/* RECENT OPERATIONS */
+
+.recent-operation-item {
+    padding: 14px 0;
+    border-bottom: 1px solid #E5EAE7;
+}
+
+.recent-operation-item strong {
+    display: block;
+    color: #145A3A;
+    margin-bottom: 5px;
+}
+
+.recent-operation-item p {
+    margin: 0 0 5px;
+    color: #555;
+}
+
+.recent-operation-item small {
+    color: #888;
+}
+
+
+/* QUICK ACTIONS */
+
+.quick-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.quick-actions button {
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background: #168653;
+    color: white;
+    cursor: pointer;
+    text-align: left;
+    font-size: 14px;
+}
+
+.quick-actions button:hover {
+    background: #145A3A;
+}
